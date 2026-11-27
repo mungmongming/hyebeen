@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>앙혱빙에게 도착한 초대장 ♡</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="decor" aria-hidden="true" id="decor">
+        </div>
+        <main class="wrap">
+            <section id="closed">
+                <div class="envelope" id="envelope">
+                    <div class="flap">
+                    </div>
+                    <div class="cover-title">초대장!</div>
+                    <div class="seal">♥</div>
+                    <div class="to">To. 앙혱빙 ♡</div>
+                </div>
+                <button id="open">초대장 열기 ♡</button>
+            </section>
+            <section class="card" id="card" aria-label="초대장">
+                <div class="inside">
+                    <div class="ribbon">🍀</div>
+                    <div style="font-size:11px;letter-spacing:3px">YOU ARE INVITED</div>
+                    <h1>초대합니다!</h1>
+                    <div style="color:#9ad2ad">♡ ── ✧ ── ♡</div>
+                    <hr class="fold">
+                    <div class="message">미지 사라지기 전 술 묵빵</div>
+                    <div class="details">
+                        <div>♡ <b>일시:</b> 이소영 시험 끝난 후</div>
+                        <div>♡ <b>초대 받은 사람:</b> 앙혱빙</div>
+                        <div>♡ <b>준비물:</b> 돈, 술을 잔뜩 마실 마음 가짐</div>
+                        <div>♡ <b>초대하는 사람:</b> 쏘야미</div>
+                    </div>
+                    <button id="accept">초대 승낙하기!</button>
+                </div>
+            </section>
+        </main>
+        <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="success">
+            <div class="popup">
+                <div style="font-size:30px;margin-bottom:12px">💌</div>
+                <img src="assets/photo.jpeg" alt="함께 찍은 사진">
+                <h2 id="success">초대 되셨습니다!</h2>
+                <p>안양에서 먹고 죽짜!!!</p>
+                <button id="close">확인 ♡</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
